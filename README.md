@@ -1,4 +1,4 @@
-# 🐾 Pet Spa Management System – `PetSpa`
+ Pet Spa Management System – `PetSpa`
 
 A MySQL-based relational database designed for managing operations at a **Pet Spa**. This system handles client and pet records, staff details, pet types, and appointment tracking for grooming, bathing, and other spa services.
 
